@@ -1,0 +1,4 @@
+/* Скрывает иконку "Этот трек можете слушать только вы" */
+[data-test-id="UGC_TRACK_ICON"] {
+    display: none !important;
+}

@@ -1,0 +1,14 @@
+{
+    "name": "HideUGCIcon",
+    "author": "dobryjigrok",
+    "description": "Скрывает иконку «Этот трек можете слушать только вы»",
+    "version": "1.0.0",
+    "css": "style.css",
+    "type": "script",
+    "tags": [
+        "hideicon",
+        "script"
+    ],
+    "image": "logo.svg",
+    "banner": "banner.svg"
+}
