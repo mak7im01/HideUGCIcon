@@ -1,23 +1,18 @@
 {
-    "name": "Hide MiniPlayer",
+    "name": "HideUGCIcon",
     "libraryLogo": "logo.svg",
+    "author": "dobryjigrok",
+    "description": "Скрывает иконку «Этот трек можете слушать только вы»",
+    "version": "1.1.1",
+    "css": "style.css",
+    "type": "script",
+    "script": "script.js",
+    "tags": [
+        "hideicon",
+        "script"
+    ],
     "image": "logo.svg",
     "banner": "banner.svg",
-    "author": "dobryjigrok",
-    "description": "Скрывает кнопку миниплеера из TitleBar с возможностью настройки",
-    "version": "1.1.0",
-    "css": "style.css",
-    "script": "script.js",
-    "type": "script",
-    "tags": [
-        "script",
-        "ui",
-        "miniplayer",
-        "utility"
-    ],
-    "dependencies": [],
-    "allowedUrls": [],
-    "supportedVersions": [],
     "installSource": "local",
-    "id": "7f36e8c582ad44a165e74f13"
+    "id": "98aef35f24614833f28f5b27"
 }
